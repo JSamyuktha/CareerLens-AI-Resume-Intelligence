@@ -1,7 +1,7 @@
 import httpx
 import streamlit as st
 
-API_URL = "API_URL = "https://careerlens-ai-resume-intelligence.onrender.com""
+API_URL = "https://careerlens-ai-resume-intelligence.onrender.com"
 
 _STATUS_PRESENTATION = {
     "supported": ("Supported", ":material/check_circle:"),
