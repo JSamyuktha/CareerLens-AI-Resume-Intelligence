@@ -1,0 +1,3 @@
+[
+  {"id":"role-ai-engineer","title":"AI Engineer role","content":"An AI engineer commonly needs Python, machine learning, embeddings, RAG, vector databases, APIs, SQL, and practical deployment skills.","category":"Role","canonical_skill":"AI Engineer","aliases":["machine learning engineer","applied ai engineer"],"related_skills":["Python","RAG","FastAPI","Vector Database","SQL"],"source_url":"https://www.onetonline.org/","source_type":"role_reference","last_reviewed":"2026-12-15"}
+]

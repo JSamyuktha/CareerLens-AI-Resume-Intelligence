@@ -1,0 +1,5 @@
+{
+  "resume_exact_python": ["Python"],
+  "resume_project_api": ["Python", "FastAPI"],
+  "resume_rag": ["Python", "RAG", "Embeddings", "Vector Database"]
+}

@@ -1,0 +1,2 @@
+We are looking for an AI Engineer with mandatory Python, RAG, FastAPI, and embeddings experience.
+Preferred: Docker and vector database experience.

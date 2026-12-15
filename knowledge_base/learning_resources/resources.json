@@ -1,0 +1,8 @@
+[
+  {"title":"FastAPI Tutorial","url":"https://fastapi.tiangolo.com/tutorial/","provider":"FastAPI","level":"Beginner","topic":"FastAPI"},
+  {"title":"Sentence Transformers Documentation","url":"https://www.sbert.net/","provider":"Sentence Transformers","level":"Intermediate","topic":"Embeddings"},
+  {"title":"Qdrant Documentation","url":"https://qdrant.tech/documentation/","provider":"Qdrant","level":"Intermediate","topic":"Vector Database"},
+  {"title":"Rank-BM25 Package","url":"https://pypi.org/project/rank-bm25/","provider":"PyPI","level":"Intermediate","topic":"BM25"},
+  {"title":"Scikit-learn Tutorials","url":"https://scikit-learn.org/stable/tutorial/index.html","provider":"Scikit-learn","level":"Beginner","topic":"Machine Learning"},
+  {"title":"Python Documentation","url":"https://docs.python.org/3/","provider":"Python","level":"Beginner","topic":"Python"}
+]

@@ -1,0 +1,36 @@
+[theme]
+base = "light"
+primaryColor = "#9A5E73"
+backgroundColor = "#FFF7F5"
+secondaryBackgroundColor = "#F8EDEF"
+textColor = "#393438"
+linkColor = "#92566B"
+borderColor = "#EEDDE2"
+blueColor = "#9A5E73"
+blueBackgroundColor = "#F8EDEF"
+blueTextColor = "#754456"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontSizes = ["36px", "29px", "20px", "18px", "16px", "15px"]
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 600
+baseRadius = "0.875rem"
+buttonRadius = "0.75rem"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#F6E8EB"
+secondaryBackgroundColor = "#F9F1F2"
+textColor = "#393438"
+linkColor = "#92566B"
+borderColor = "#EEDDE2"
+primaryColor = "#9A5E73"
+blueColor = "#9A5E73"
+blueBackgroundColor = "#F8EDEF"
+blueTextColor = "#754456"

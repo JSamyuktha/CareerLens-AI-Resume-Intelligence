@@ -1,0 +1,3 @@
+Alex Example
+Python developer with FastAPI and SQL experience. Built a REST API for a synthetic library project.
+Completed a course in Machine Learning.

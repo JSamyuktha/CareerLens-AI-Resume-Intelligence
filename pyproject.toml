@@ -1,0 +1,31 @@
+[project]
+name = "careerlens-ai"
+version = "1.0.0"
+description = "Evidence-grounded resume intelligence and skill-gap analysis"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.34",
+  "streamlit>=1.41",
+  "python-dotenv>=1.0",
+  "pydantic>=2.10",
+  "httpx>=0.28",
+  "pymupdf>=1.25",
+  "python-docx>=1.1",
+  "google-genai>=1.0",
+  "rank-bm25>=0.2",
+  "sqlalchemy>=2.0",
+  "psycopg[binary]>=3.2",
+  "pandas>=2.2",
+  "pydantic-settings>=2.7",
+]
+
+[project.optional-dependencies]
+rag = ["sentence-transformers>=3.3", "qdrant-client>=1.13"]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.24"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

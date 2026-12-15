@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded files and storage
+storage/*
+!storage/.gitkeep
+
+# Private documents
+*.pdf
+*.docx
+
+# Cache and generated files
+.cache/
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+test-log.txt
+.streamlit/secrets.toml

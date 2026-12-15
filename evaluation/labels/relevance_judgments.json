@@ -1,0 +1,4 @@
+[
+  {"query":"How does RAG work?","relevant":["skill-rag-0"],"baseline_ranking":["skill-rag-0","skill-embeddings-0","skill-bm25-0"]},
+  {"query":"Vector database for embeddings","relevant":["skill-vector-db-0"],"baseline_ranking":["skill-vector-db-0","skill-qdrant-0","skill-embeddings-0"]}
+]
